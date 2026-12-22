@@ -1,0 +1,92 @@
+{
+    "debug": true,
+    "write": false,
+    "rx-filter": "0,0,0,-,0,0,0,-",
+    "max-queue-size": 32000,
+    "interval": 10,
+    "vscp-class": 10,
+    "coding": "float",
+    "temperature-unit": "C",
+    "angle-unit": "degree",
+    "angular-rate-unit": "rpm",
+    "index": 0,
+    "zone": 0,
+    "subzone": 0,
+    "temperature-correction": 0.0,
+    "range": 4,
+    "gyro-range": 2000,
+    "average": 1,
+    "spi-speed": 1000000,
+    "autodetect": false,
+    "autodetect-devices": [],
+    "report-errors": true,
+    "measurements": {
+        "acceleration-x": {
+            "enable": true,
+            "index": 0,
+            "guid-id": -1
+        },
+        "acceleration-y": {
+            "enable": true,
+            "index": 1,
+            "guid-id": -1
+        },
+        "acceleration-z": {
+            "enable": true,
+            "index": 2,
+            "guid-id": -1
+        },
+        "angular-rate-x": {
+            "enable": true,
+            "index": 0,
+            "guid-id": -1
+        },
+        "angular-rate-y": {
+            "enable": true,
+            "index": 1,
+            "guid-id": -1
+        },
+        "angular-rate-z": {
+            "enable": true,
+            "index": 2,
+            "guid-id": -1
+        },
+        "pitch": {
+            "enable": true,
+            "index": 3,
+            "guid-id": -1
+        },
+        "roll": {
+            "enable": true,
+            "index": 4,
+            "guid-id": -1
+        },
+        "tilt": {
+            "enable": true,
+            "index": 5,
+            "guid-id": -1
+        },
+        "temperature": {
+            "enable": true,
+            "index": 6,
+            "guid-id": -1
+        }
+    },
+    "sensors": [
+        {
+            "device": "simulate:0,0,1,0,0,30,24.5",
+            "name": "simulated"
+        }
+    ],
+    "logging": {
+        "console-enable-log": true,
+        "console-log-level": "debug",
+        "console-pattern": "[vscpl2drv-rpi-bmi160 %c] [%^%l%$] %v",
+        "file-enable-log": true,
+        "file-log-level": "debug",
+        "file-pattern": "[vscpl2drv-rpi-bmi160 %c] [%^%l%$] %v",
+        "file-path": "/var/log/vscp/vscpl2drv-rpi-bmi160.log",
+        "file-max-size": 5242880,
+        "file-max-files": 7
+    }
+}
