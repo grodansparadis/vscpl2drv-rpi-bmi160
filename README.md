@@ -8,6 +8,8 @@
 
 <img src="./logo.png" width="100">
 
+**Documentation:** <https://grodansparadis.github.io/vscpl2drv-rpi-bmi160/>
+
   * **Available for**: Linux (Raspberry Pi 32-bit and 64-bit, and other Linux computers with I²C or SPI)
   * **Driver**: libvscpl2drv-rpi-bmi160.so
 
