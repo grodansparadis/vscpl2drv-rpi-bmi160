@@ -203,4 +203,4 @@ The source code and the full documentation: <https://github.com/grodansparadis/v
 
 # COPYRIGHT
 
-Copyright 2000-2026 Åke Hedman, Grodans Paradis AB. See the LICENSE file of the driver.
+Copyright 2000-2027 Åke Hedman, Grodans Paradis AB. See the LICENSE file of the driver.
